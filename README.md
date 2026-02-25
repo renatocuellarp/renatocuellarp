@@ -20,7 +20,7 @@ crítica y el contexto normativo chileno y latinoamericano.
 | [TIP + Matriz de Riesgos Dinámica](#) | Integración de threat intelligence en tiempo real con gestión ISO 27001, adaptado a OIV bajo Ley 21.663 | 🔨 En desarrollo |
 | [ClearSignal](#) | Herramienta asistida por IA para comunicación técnica en ciberseguridad, diseñada desde experiencia vivida | 🌱 Iniciando |
 | [Threat Intelligence: Sector Portuario](#) | Análisis de amenazas para operadores portuarios en Latinoamérica | 📋 Planificado |
-| [Playbooks IR — Taxonomía ANCI](#) | Set de playbooks de respuesta a incidentes alineados a regulación chilena | 📋 Planificado |
+| [Playbooks IR — Taxonomía ANCI](#) | Set de playbooks de respuesta a incidentes alineados a regulación chilena | 🔨 En desarrollo |
 
 ---
 
